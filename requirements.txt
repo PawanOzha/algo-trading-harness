@@ -1,0 +1,18 @@
+# Beast Mind Harness — Python 3.11+ recommended.
+# Python 3.14: use requirements as below (pandas-ta omitted; indicators are built-in).
+# Python 3.11–3.13: optionally `pip install pandas-ta MetaTrader5` for extras.
+
+pydantic-ai-slim[openai]>=0.0.14
+pydantic>=2.5
+pydantic-settings>=2.0
+pandas>=2.0
+numpy>=1.24
+httpx>=0.27
+loguru>=0.7
+python-dotenv>=1.0
+
+# Optional (Windows; often limited to Python <3.14 — install only if supported):
+# MetaTrader5
+
+# Optional (Python <3.14 only — pulls numba):
+# pandas-ta

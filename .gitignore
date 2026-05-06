@@ -1,0 +1,10 @@
+.env.local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+logs/*.jsonl
+logs/kill_switch_state.json
+.idea/
+.vscode/
